@@ -26,3 +26,8 @@ Email Header Information
     X-Spam-Status: score=3.7 tests=DNS_FROM_RFC_POST, HTML_00_10, HTML_MESSAGE, HTML_SHORT_LENGTH version=3.1.7
     X-Spam-Level: ***
     Message Body: Hello.
+
+
+## Library
+
+https://gitlab.com/nodemailer/mailparser2
