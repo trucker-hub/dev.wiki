@@ -7,11 +7,11 @@
 
 Email Header Information 
 
-    From: Media Temple user (mt.kb.user@gmail.com)
+    From: user (user@gmail.com)
     Subject: article: How to Trace a Email
     Date: January 25, 2011 3:30:58 PM PDT
     To: user@example.com
-    Return-Path: <mt.kb.user@gmail.com>
+    Return-Path: <user@gmail.com>
     Envelope-To: user@example.com
     Delivery-Date: Tue, 25 Jan 2011 15:31:01 -0700
     Received: from po-out-1718.google.com ([72.14.252.155]:54907) by cl35.gs01.gridserver.com with esmtp (Exim 4.63)(envelope-from <mt.kb.user@gmail.com>) id 1KDoNH-0000f0-RL for user@example.com; Tue, 25 Jan 2011 15:31:01 -0700
@@ -25,4 +25,4 @@ Email Header Information
     Content-Type: multipart/alternative; boundary="----=_Part_3927_12044027.1214951458678"
     X-Spam-Status: score=3.7 tests=DNS_FROM_RFC_POST, HTML_00_10, HTML_MESSAGE, HTML_SHORT_LENGTH version=3.1.7
     X-Spam-Level: ***
-    Message Body: This is a KnowledgeBase article that provides information on how to find email headers and use the data to trace a email.
+    Message Body: Hello.
