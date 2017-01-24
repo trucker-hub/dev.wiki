@@ -1,4 +1,9 @@
-First project Email Data mining
+# First project Email Data mining
+
+## Scope: 
+
+* Header information mining (when, who, subject)
+* Email body mining
 
     From: Media Temple user (mt.kb.user@gmail.com)
     Subject: article: How to Trace a Email
