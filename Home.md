@@ -5,6 +5,8 @@
 * Header information mining (when, who, subject)
 * Email body mining
 
+Email Header Information 
+
     From: Media Temple user (mt.kb.user@gmail.com)
     Subject: article: How to Trace a Email
     Date: January 25, 2011 3:30:58 PM PDT
