@@ -1,4 +1,4 @@
-# First project Email Data mining
+# First 2017 project: Email Data mining
 
 ## Scope: 
 
