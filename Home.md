@@ -33,3 +33,4 @@ Email Header Information
 * Read Email: https://github.com/chirag04/mail-listener2
 * Parse Email: https://gitlab.com/nodemailer/mailparser2
 * Understanding Email: https://github.com/NaturalNode/natural
+* More natural languages processing: https://www.npmjs.com/browse/keyword/natural%20language%20processing
