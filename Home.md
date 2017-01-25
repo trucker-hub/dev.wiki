@@ -34,3 +34,4 @@ Email Header Information
 * Parse Email: https://gitlab.com/nodemailer/mailparser2
 * Understanding Email: https://github.com/NaturalNode/natural
 * More natural languages processing: https://www.npmjs.com/browse/keyword/natural%20language%20processing
+* Sentiment analysis: https://cloud.google.com/natural-language/docs/analyzing-sentiment
