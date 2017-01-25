@@ -35,3 +35,4 @@ Email Header Information
 * Understanding Email: https://github.com/NaturalNode/natural
 * More natural languages processing: https://www.npmjs.com/browse/keyword/natural%20language%20processing
 * Sentiment analysis: https://cloud.google.com/natural-language/docs/analyzing-sentiment
+* Google Cloud Client: https://github.com/GoogleCloudPlatform/google-cloud-node
